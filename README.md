@@ -47,6 +47,7 @@ BepInEx（MOD を読み込むための道具）と、日本語化のプラグイ
 ## 配布元
 
 ・最新版: https://github.com/sshu33/RoRJapanese/releases/latest  
+・説明（Steam ガイド）: https://steamcommunity.com/sharedfiles/filedetails/?id=3853247236  
 
 
 ## ライセンス
